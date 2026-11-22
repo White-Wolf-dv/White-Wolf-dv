@@ -1,81 +1,115 @@
-# Hi 👋, I'm White wolf 🐺
-<h1 align="center">I have no boundaries </h1>
+<div align="center">
 
-![logo](https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/CA.jpg)
+# Hi 👋, I'm White Wolf 🐺
+### *I have no boundaries*
 
-## Who Am i?
+<br />
 
-```
-  I am a developer and game designer with Unreal Engine.
+<img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/CA.jpg" alt="White Wolf Banner" width="100%" />
 
-  Design and develop an anti-crack lock using C++
+</div>
 
-  Fluent in C++ and (C#) .NET Core.
+---
 
-  Gamer and content creator.
+## 🐺 Who Am I?
 
-  Game Level designer from 2018 to present
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <ul>
+        <li>🎮 <strong>Game Designer & Developer</strong> specializing in <strong>Unreal Engine</strong></li>
+        <li>🗺️ <strong>Game Level Designer</strong> (2018 – Present)</li>
+        <li>🔐 Designing and developing <strong>anti-crack protection locks</strong> using <strong>C++</strong></li>
+        <li>💻 Fluent in <strong>C++</strong> and <strong>C# (.NET Core)</strong></li>
+        <li>🎬 <strong>Gamer & Content Creator</strong></li>
+        <li>🧭 Active in the field of countering LGBT and "woke" ideologies</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/IMG/14.jpg" alt="White Wolf" width="100%" />
+    </td>
+  </tr>
+</table>
 
-  Active in the field of countering LGBT and "woke" ideologies,
-```
+---
+
+## 🌐 My Limitations
+
+> [!NOTE]
+> I live in Iran, where internet access is severely restricted. Because of this, I share various methods and workarounds on my page to help others facing the same limitations.
+
+---
+
+## 🛠️ Software I Developed
+
+| Project | Status |
+| :--- | :---: |
+| **GafelSound** | ✅ Completed |
+| **Atena-NetSpeed** | ✅ Completed |
+| **Atena-Battery** | ✅ Completed |
+| **BIBI Player** | 🚧 In Development |
+| **Video Player** | 🚧 In Development |
+
+<br />
+
 <p align="center">
-  
-<img width="70%" height="500%" src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/IMG/14.jpg">
-
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/35.gif" alt="White Wolf Showcase" width="70%" />
 </p>
 
-## My limitations
-<br>
+---
 
->I live in Iran and the internet is severely limited in Iran,
-><br>
-> so I'm posting
->a number of methods on my page for those who have problems like me.
-<br>
+<div align="center">
 
-## software I developed
+### 🧰 Languages & Tools
 
-> BIBI palyer   (in develop)
-> <br>
-> video palyer (in develop)
-> <br>
-> GafelSound (complete)
-> <br>
-> Atena-NetSpeed (complete)
-> <br>
-> Atena-Battery (complete)
 <p align="center">
-<img width="70%" height="500%" src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/35.gif" >
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://unity.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" width="42" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://unrealengine.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="Unreal Engine" width="42" height="42" />
+  </a>
 </p>
 
+<br />
+
+### 📡 Connect With Me
+
+<p align="center">
+  <a href="https://instagram.com/i_white_wolf" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="i_white_wolf" height="32" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://youtube.com/@white_wolf_ss" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@white_wolf_ss" height="32" width="42" />
+  </a>
+</p>
 
 <!--
 <a href="http://www.coffeete.ir/white_wolf">
-       <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" style="width:260px;" />
-</a> -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="i_white_wolf" height="30" width="40" /></a>
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@white_wolf_ss" height="30" width="40" /></a>
-</p>
-
-
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
-
-<!--
-**White-Wolf-dv/White-Wolf-dv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" style="width:260px;" />
+</a>
 -->
+
+</div>
