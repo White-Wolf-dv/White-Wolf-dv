@@ -97,7 +97,7 @@
 ### 📡 Connect With Me
 
 <p align="center">
-  <a href="https://instagram.com/i_white_wolf" target="_blank" rel="noreferrer">
+  <a href="https://www.instagram.com/whitewolfepic" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="i_white_wolf" height="32" width="42" />
   </a>
   &nbsp;&nbsp;
