@@ -47,8 +47,12 @@
 | **GafelSound** | ✅ Completed |
 | **Atena-NetSpeed** | ✅ Completed |
 | **Atena-Battery** | ✅ Completed |
+| **GGSound** | ✅ Completed |
+| **Omega Wild** | ✅ Completed |
 | **BIBI Player** | 🚧 In Development |
 | **Video Player** | 🚧 In Development |
+
+
 
 <br />
 
