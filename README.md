@@ -101,10 +101,11 @@
 
 </div>
 
-<div aling="center">
+<div align="center">
   
 ### 📡 Connect With Me
 
+</div>
 <p align="center">
   <a href="https://www.instagram.com/whitewolfepic" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="i_white_wolf" height="32" width="42" />
@@ -120,4 +121,4 @@
   <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" style="width:260px;" />
 </a>
 -->
-</div>
+
