@@ -53,7 +53,7 @@
 <br />
 
 <p align="center">
-  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/35.gif" alt="White Wolf Showcase" width="70%" />
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/33.gif" alt="White Wolf Showcase" width="70%" />
 </p>
 
 ---
