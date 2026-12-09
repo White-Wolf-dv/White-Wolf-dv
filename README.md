@@ -26,7 +26,7 @@
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/IMG/14.jpg" alt="White Wolf" width="100%" />
+      <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/35.gif" alt="White Wolf" width="100%" />
     </td>
   </tr>
 </table>
