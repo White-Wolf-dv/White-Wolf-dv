@@ -48,7 +48,7 @@
 | **Atena-Battery** | ✅ Completed | **GGSound** | ✅ Completed |
 | **Omega Wild** | ✅ Completed | **obsidian local sync** | ✅ Completed |
 | **Persian Fact** | ✅ Completed | **Emi Widget** | ✅ Completed |
-| **BIBI Player** | 🚧 In Development | **Video Player** | 🚧 In Development |
+| **BIBI Player** | 🚧 In Development | **Had Island** | ✅ Completed |
 
 <br />
 
