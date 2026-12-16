@@ -49,7 +49,7 @@
 | **Omega Wild** | ✅ Completed | **obsidian local sync** | ✅ Completed |
 | **Persian Fact** | ✅ Completed | **Emi Widget** | ✅ Completed |
 | **BIBI Player** | 🚧 In Development | **Had Island** | ✅ Completed |
-| **Natural Writing Skills Claude** | ✅ Completed |
+| **Natural Writing Skills Claude** | ✅ Completed | **LYRA** | ✅ Completed |
 <br />
 
 <p align="center">
