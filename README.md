@@ -22,7 +22,6 @@
         <li>🔐 Designing and developing <strong>anti-crack protection locks</strong> using <strong>C++</strong></li>
         <li>💻 Fluent in <strong>C++</strong> and <strong>C# (.NET Core)</strong></li>
         <li>🎬 <strong>Gamer & Content Creator</strong></li>
-        <li>🧭 Active in the field of countering LGBT and "woke" ideologies</li>
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
