@@ -49,6 +49,7 @@
 | **Persian Fact** | ✅ Completed | **Emi Widget** | ✅ Completed |
 | **BIBI Player** | 🚧 In Development | **Had Island** | ✅ Completed |
 | **Natural Writing Skills Claude** | ✅ Completed | **LYRA** | ✅ Completed |
+| **Edgerunners DL** | ✅ Completed | **youtube DL cyberpunk** | ✅ Completed |
 <br />
 
 <p align="center">
